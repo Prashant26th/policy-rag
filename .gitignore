@@ -22,11 +22,11 @@ env/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Vector stores (large binary files)
-faiss_store/
-chroma_db/
-*.index
-*.pkl
+# Vector stores (large binary files - uncomment to exclude)
+# faiss_store/
+# chroma_db/
+# *.index
+# *.pkl
 
 # IDE
 .vscode/
