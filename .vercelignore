@@ -1,0 +1,11 @@
+.venv/
+faiss_store/
+__pycache__/
+*.pyc
+.git/
+notebook/
+*.ipynb
+agenticrag/
+typesense.ipynb
+1-rag_evaluation.ipynb
+PageIndex_Vectorless_RAG_CrashCourse*.ipynb

@@ -1,0 +1,24 @@
+[project]
+name = "rag-tutorials"
+version = "0.1.0"
+dependencies = [
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langchain-text-splitters",
+    "pypdf",
+    "pymupdf",
+    "sentence-transformers",
+    "faiss-cpu",
+    "chromadb",
+    "langchain-groq",
+    "python-dotenv",
+    "typesense",
+    "langchain_openai",
+    "langgraph",
+    "streamlit",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
