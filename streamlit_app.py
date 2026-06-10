@@ -274,9 +274,9 @@ if not st.session_state.messages and st.session_state.rag_search is not None:
     col1, col2, col3 = st.columns(3)
     
     example_queries = [
-        "What is attention mechanism?",
-        "Explain machine learning",
-        "What is neural network?"
+        "What is the leave policy in UK?",
+        "How many casual leaves are available for India?",
+        "What is the termination policy?"
     ]
     
     with col1:
