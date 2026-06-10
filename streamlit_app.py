@@ -9,7 +9,7 @@ load_dotenv()
 
 # Page configuration
 st.set_page_config(
-    page_title="RAG Chat Assistant",
+    page_title="HR Policy Chat Bot",
     page_icon="🤖",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -64,8 +64,7 @@ if "sources" not in st.session_state:
     st.session_state.sources = {}
 
 # Main chat interface - Show title first
-st.title("🤖 RAG Chat Assistant")
-st.markdown("*Powered by FAISS, Sentence Transformers, and Groq LLM*")
+st.title("HR Policy Chat Bot")
 
 # Sidebar for settings
 with st.sidebar:
